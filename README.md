@@ -1,39 +1,24 @@
 # Unit Converter
 
-[![Try Online](https://img.shields.io/badge/Try%20Online-risetop.top-blue)](https://risetop.top/unit-converter.html)
+Convert between metric, imperial, and digital units. Supports length, weight, temperature, volume, speed, data, and more.
 
-Convert between metric, imperial, and digital units
+## Features
 
-## ✨ Features
+- 50+ unit categories
+- Real-time conversion as you type
+- Swap input/output with one click
+- Copy results instantly
+- Common conversion presets (km↔mi, kg↔lb, °C↔°F)
+- Clean, responsive interface
 
-- **Free & Online** — No installation required, works entirely in your browser
-- **Fast & Lightweight** — Instant results with minimal page load
-- **Clean Interface** — Simple, intuitive design focused on usability
-- **No Data Stored** — All processing happens locally on your device
-- **Mobile Friendly** — Works on desktop, tablet, and mobile
+## Try It Online
 
-## 🚀 How to Use
+👉 **[Unit Converter](https://risetop.top/unit-converter.html)** — Free online tool, no sign-up required.
 
-1. Visit [risetop.top/unit-converter.html](https://risetop.top/unit-converter.html)
-2. Enter your input in the provided field
-3. Get instant results
+## Supported Categories
 
-## 🛠️ Use Cases
+Length, Weight/Mass, Temperature, Volume, Area, Speed, Time, Data Storage, Pressure, Energy, and more.
 
-- **Developers** — Quick utility during development and debugging
-- **Designers** — Color picking, placeholder text, image conversion
-- **Security** — Password generation, hash creation, JWT inspection
-- **Content Creators** — Markdown editing, text comparison
-- **Students & Learners** — Understanding encoding, hashing, and data formats
+## License
 
-## 🔗 Online Tool
-
-👉 **Use now:** [https://risetop.top/unit-converter.html](https://risetop.top/unit-converter.html)
-
-## 📦 About
-
-Convert between metric, imperial, and digital units. Built with performance and simplicity in mind.
-
----
-
-**Keywords:** unit,converter, online tool, free tool, web utility, developer tool, browser tool
+MIT License — use freely in your own projects.
